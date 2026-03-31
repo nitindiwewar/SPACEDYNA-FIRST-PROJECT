@@ -1,0 +1,164 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar .nav-link:hover {
+    color: #dc3545;
+}
+
+/* Home section */
+.hero {
+    margin: auto;
+    padding-top: 30px;
+    padding-top: 20px;
+
+}
+
+
+
+
+/* about section */
+.icon {
+
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon img {
+    width: 40px;
+}
+
+.about-item {
+    gap: 20px;
+    align-items: center;
+
+    border-radius: 10px;
+}
+
+.about-item h5 {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.about-item h5 {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+
+/* services section */
+.progress {
+    height: 6px;
+    background: #e9ecef;
+}
+
+.progress-bar {
+    border-radius: 5px;
+}
+
+.img1 {
+    width: 500px;
+}
+
+/* Remove background on small screens */
+
+
+
+/* portfolio section */
+
+.card1 {
+    border: 1px solid rgba(128, 128, 128, 0.219);
+    width: 180px;
+    border-radius: 10px;
+    background-color: white;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card1 img {
+    height: 130px;
+    width: auto;
+}
+
+.item {
+    position: relative;
+    background: #fff;
+    padding: 50px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.showed-content img {
+    width: 120px;
+    transition: 0.4s;
+}
+
+.hidden-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #ff512f, #ff2a68);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    opacity: 0;
+    transition: 0.4s;
+    border-radius: 20px;
+}
+
+.item:hover .hidden-content {
+    opacity: 1;
+
+}
+
+.item:hover .showed-content {
+    opacity: 0;
+}
+
+.hidden-content h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hidden-content p {
+    font-size: 14px;
+}
+
+
+
+/* blog section */
+.right-content img {
+    padding: 10px;
+    border-radius: 25px;
+}
+
+#icon span {
+    font-size: small;
+    color: gray;
+}
+
+
+.left-content a {
+    text-decoration: none;
+}
+
+
+
+/* message section */
